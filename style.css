@@ -40,23 +40,32 @@ nav ul li a {
     font-size: 14px;
 }
 
-/* Header */
+
+
+
 header {
-    height: 60vh;
-    background: #f4f4f4;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('arkaplan.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
     text-align: center;
-    border-bottom: 5px solid #000;
-    margin-top: 50px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column; /* Yazıları alt alta dizer */
+    align-items: center;
+    justify-content: center;
+    color: white; /* İsim ve daktilo yazısı beyaz olur */
 }
 
-header h1 {
-    font-size: 4rem;
-    letter-spacing: 5px;
-    color: #000;
+
+
+#typewriter {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ddd; /* Hafif gri, teknolojik bir hava katar */
+    min-height: 1.6em; /* Yazı yazılırken sayfanın zıplamasını engeller */
 }
+
 
 /* Section Ayarları */
 section {

@@ -19,8 +19,8 @@
 
     <header>
         <div class="header-content">
-            <h1>MUSTAFA</h1>
-            <p>Mekatronik Teknolojisi Öğrencisi</p>
+            <h1>MUSTAFA SAMET YILMAZ</h1>
+            <p id="typewriter"></p>
             <p>Çanakkale Onsekiz Mart Üniversitesi</p>
         </div>
     </header>
@@ -31,18 +31,18 @@
 
 
     <section id="hakkimda">
-        <div class="section-container">
+    <div class="section-container hakkimda-grid">
+        <div class="hakkimda-yazi">
             <h2>Hakkımda</h2>
-            <div class="about-flex">
-                <div class="about-text">
-                    <p>Çanakkale Onsekiz Mart Üniversitesi'nde Mekatronik Teknolojisi eğitimi alıyorum. Endüstriyel otomasyon, PLC sistemleri ve yazılım geliştirme konularına ilgi duyuyorum. Teknik becerilerimi pratik projelerle birleştirerek endüstriyel çözümler üretmeyi hedefliyorum.</p>
-                </div>
-                <div class="about-image">
-                    <img src="https://www.comu.edu.tr/assets/images/logo.png" alt="ÇOMÜ Logo" style="width: 150px;">
-                </div>
-            </div>
+            <p>Ben Mustafa Samet Yılmaz...</p>
         </div>
-    </section>
+        <div class="hakkimda-ikonlar">
+            <div class="ikon-item"><i class="fas fa-university"></i> ÇOMÜ</div>
+            <div class="ikon-item"><i class="fas fa-microchip"></i> Mekatronik Teknolojisi</div>
+            <div class="ikon-item"><i class="fas fa-user-graduate"></i> Stajyer</div>
+        </div>
+    </div>
+</section>
 
 
 
@@ -203,6 +203,29 @@
     <footer>
         <p>&copy; 2026 Mustafa. Tüm Hakları Saklıdır.</p>
     </footer>
+
+
+
+
+<script>
+    var i = 0;
+    var txt = 'Mekatronik Teknolojisi Öğrencisi'; /* Yazılacak metin */
+    var speed = 100; /* Yazma hızı (ms) */
+
+    function typeWriter() {
+        if (i < txt.length) {
+            document.getElementById("typewriter").innerHTML += txt.charAt(i);
+            i++;
+            setTimeout(typeWriter, speed);
+        }
+    }
+    // Sayfa yüklendiğinde efekti başlat
+    window.onload = typeWriter;
+</script>
+
+
+       
+
 
 </body>
 </html>
