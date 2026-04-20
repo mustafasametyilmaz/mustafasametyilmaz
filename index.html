@@ -3,104 +3,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Yapı & Dekor | Premium Tasarımlar</title>
-    
+    <title>Mustafa Samet Yılmaz | Industrial Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;600;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <nav>
-        <div class="logo">OUR<b>YAPI&DEKOR</b></div>
-        <ul>
-            <li><a href="#home">Ana Sayfa</a></li>
-            <li><a href="#products">Koleksiyon</a></li>
-            <li><a href="#contact">İletişim</a></li>
-        </ul>
-        <div class="nav-social">
-            <a href="https://www.instagram.com/onur_mutfakk/" target="_blank" class="ig"><i class="fab fa-instagram"></i></a>
+        <div class="nav-container">
+            <div class="logo">MSY<span>26</span></div>
+            <ul>
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#deneyim">Deneyim</a></li>
+                <li><a href="#projeler">Projeler</a></li>
+                <li><a href="#yetenekler">Teknik</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
         </div>
     </nav>
 
-    <header id="home" class="hero">
+    <header>
         <div class="hero-content">
-            <h1>Sanatla Dokunulmuş<br>Yaşam Alanları</h1>
-            <p>Evinizin hikayesini bizimle yeniden yazın.</p>
-            <a href="#products" class="btn-main">KOLEKSİYONU KEŞFET</a>
-            
-            <div class="hero-social-card">
-                <span>BİZİ TAKİP EDİN</span>
-                <div class="icons">
-                    <a href="https://www.instagram.com/onur_mutfakk/" target="_blank"><i class="fab fa-instagram"></i></a>
-                </div>
+            <h2 class="reveal">MEKATRONİK TEKNİKERİ</h2>
+            <h1 class="glitch" data-text="MUSTAFA SAMET YILMAZ">MUSTAFA SAMET YILMAZ</h1>
+            <p id="typewriter" class="typewriter"></p>
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="mouse"></div>
             </div>
         </div>
     </header>
 
-    <section id="products" class="section">
-        <div class="container">
-            <h2 class="section-title">Özel Seçkiler</h2>
-            <div class="product-grid">
-                <div class="product-card" data-product="ruby">
-                    <div class="img-box">
-                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80">
-                        <div class="overlay"><button class="detail-btn">İNCELE</button></div>
-                    </div>
-                    <div class="p-details">
-                        <h3>Ruby Safir Koltuk</h3>
-                        <span class="price">52.000 TL</span>
+    <main>
+        <section id="philosophy" class="full-width-dark">
+            <div class="inner-content">
+                <div class="phi-box">
+                    <h3>KAIZEN<span>改善</span></h3>
+                    <p>"Sürekli iyileştirme sadece bir iş stratejisi değil, teknik mükemmeliyetin temelidir. Her proje, bir öncekinden %1 daha iyi olmalıdır."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="hakkimda" class="section-container">
+            <div class="about-grid">
+                <div class="section-info">
+                    <span class="step-num">01</span>
+                    <h2 class="title-main">PROFİL</h2>
+                </div>
+                <div class="about-text">
+                    <p>Çanakkale Onsekiz Mart Üniversitesi'nde Mekatronik Teknolojisi eğitimi alarak endüstriyel sistemlerin kalbine dokunuyorum. Karmaşık otomasyon problemlerine, yalın ve verimli çözümler üretmek temel motivasyonumdur.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="deneyim" class="section-container bg-light">
+            <div class="section-info">
+                <span class="step-num">02</span>
+                <h2 class="title-main">DENEYİM & EĞİTİM</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time-year">2026 - GÜNCEL</div>
+                    <div class="time-content">
+                        <h3>Mekatronik Uygulamaları</h3>
+                        <p>Arduino & Python tabanlı endüstriyel izleme sistemleri geliştirme.</p>
                     </div>
                 </div>
-                <div class="product-card" data-product="oak">
-                    <div class="img-box">
-                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80">
-                        <div class="overlay"><button class="detail-btn">İNCELE</button></div>
+                <div class="timeline-item">
+                    <div class="time-year">2025 - 2026</div>
+                    <div class="time-content">
+                        <h3>Toyota Long-Term Internship Application</h3>
+                        <p>Endüstriyel üretim hattı, PLC sistemleri ve saha operasyonları odaklı teknik hazırlık süreci.</p>
                     </div>
-                    <div class="p-details">
-                        <h3>Meşe Yemek Masası</h3>
-                        <span class="price">21.000 TL</span>
+                </div>
+                <div class="timeline-item">
+                    <div class="time-year">2024 - 2026</div>
+                    <div class="time-content">
+                        <h3>ÇOMÜ - Mekatronik Teknolojisi</h3>
+                        <p>Ön Lisans Eğitimi - Otomasyon, Hidrolik-Pnömatik ve Termodinamik çalışmaları.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="contact-glass-card">
-                <div class="contact-info">
-                    <span class="subtitle">İletişim</span>
-                    <h2>Hayallerinizi Birlikte Tasarlayalım</h2>
-                    <p>WhatsApp üzerinden fiyat teklifi alabilirsiniz.</p>
-                    <a href="https://wa.me/905551543081" target="_blank" class="wa-luxury-btn">
-                        <i class="fab fa-whatsapp"></i> WHATSAPP DESTEK
-                    </a>
+        <section id="projeler" class="section-container">
+            <div class="section-info">
+                <span class="step-num">03</span>
+                <h2 class="title-main">PROJELER</h2>
+            </div>
+            <div class="modern-project-grid">
+                <div class="m-project-card">
+                    <div class="m-card-img"><img src="ipliktakip.png" alt="Proje"></div>
+                    <div class="m-card-content">
+                        <h4>İplik Takip Sistemi</h4>
+                        <p>Arduino & Python ile anlık sensör veri analizi.</p>
+                        <a href="#">DETAYLARI GÖR</a>
+                    </div>
                 </div>
-                <div class="contact-insta-link">
-                    <a href="https://www.instagram.com/onur_mutfakk/" target="_blank">
-                        <i class="fab fa-instagram"></i> @onur_mutfakk
-                    </a>
+                <div class="m-project-card">
+                    <div class="m-card-img"><img src="teknikcizim.png" alt="Proje"></div>
+                    <div class="m-card-content">
+                        <h4>Teknik Tasarımlar</h4>
+                        <p>AutoCAD ile mekanik parça ve pano yerleşim çizimleri.</p>
+                        <a href="#">TASARIMLARI AÇ</a>
+                    </div>
+                </div>
+                <div class="m-project-card">
+                    <div class="m-card-img"><img src="atolye.png" alt="Proje"></div>
+                    <div class="m-card-content">
+                        <h4>PLC Otomasyon Panosu</h4>
+                        <p>Omron HMI ve Modbus RTU haberleşme protokolleri uygulaması.</p>
+                        <a href="#">RAPORU İNDİR</a>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section id="yetenekler" class="section-container dark-section">
+            <h2 class="title-main light">TEKNİK YETERLİLİK</h2>
+            <div class="skills-showcase">
+                <div class="skill-category">
+                    <h4>OTOMASYON</h4>
+                    <ul>
+                        <li>PLC Programlama (Omron, Siemens)</li>
+                        <li>HMI & SCADA Arayüz Tasarımı</li>
+                        <li>Modbus RTU / TCP Haberleşme</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>YAZILIM & ANALİZ</h4>
+                    <ul>
+                        <li>C++ (Algoritma ve Mantık)</li>
+                        <li>Python (Veri İzleme)</li>
+                        <li>Arduino & IoT Çözümleri</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>MEKANİK & SİSTEM</h4>
+                    <ul>
+                        <li>Hidrolik & Pnömatik Sistem Analizi</li>
+                        <li>AutoCAD & Teknik Resim</li>
+                        <li>Termodinamik Hesaplamalar</li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <div id="productModal" class="modal">
-        <div class="modal-content">
-            <span class="close-modal">&times;</span>
-            <div class="modal-body">
-                <div class="modal-img-wrap"><img id="modalImg" src=""></div>
-                <div class="modal-info">
-                    <h2 id="modalTitle"></h2>
-                    <p id="modalPrice" class="m-price"></p>
-                    <a href="#" class="wa-luxury-btn modal-wa" target="_blank"><i class="fab fa-whatsapp"></i> BİLGİ AL</a>
+        <section id="iletisim" class="section-container">
+            <div class="contact-box">
+                <div class="contact-text">
+                    <h2>BİR PROJENİZ Mİ VAR?</h2>
+                    <p>Teknik detaylar ve iş birliği için benimle iletişime geçin.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
                 </div>
+                <form action="#" class="minimal-form">
+                    <input type="text" placeholder="İSİM">
+                    <input type="email" placeholder="E-POSTA">
+                    <textarea placeholder="MESAJINIZ"></textarea>
+                    <button type="submit">GÖNDER</button>
+                </form>
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
-    <script src="script.js"></script>
+    <footer>
+        <p>MUSTAFA SAMET YILMAZ &copy; 2026 | SAKARYA - ÇANAKKALE</p>
+    </footer>
+
+    <script>
+        var i = 0;
+        var txt = 'SÜREKLİ İYİLEŞTİRME VE TEKNİK MÜKEMMELİYET.';
+        function typeWriter() {
+            if (i < txt.length) {
+                document.getElementById("typewriter").innerHTML += txt.charAt(i);
+                i++;
+                setTimeout(typeWriter, 80);
+            }
+        }
+        window.onload = typeWriter;
+    </script>
 </body>
 </html>
