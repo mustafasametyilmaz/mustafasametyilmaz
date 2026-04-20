@@ -1,272 +1,129 @@
-/* Genel Ayarlar */
+:root {
+    --black: #000000;
+    --dark: #0a0a0a;
+    --gray: #1a1a1a;
+    --light-gray: #f4f4f4;
+    --white: #ffffff;
+    --accent: #ffffff;
+}
+
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth; /* Yumuşak kaydırma efekti */
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
 }
 
 body {
-    background-color: #ffffff;
-    color: #333;
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: var(--black);
+    color: var(--white);
     line-height: 1.6;
 }
 
 /* Navigasyon */
 nav {
-    background: #000;
-    color: #fff;
-    padding: 15px 0;
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 1000;
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    padding: 30px 50px; background: rgba(0,0,0,0.9);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
-nav ul {
-    display: flex;
-    justify-content: center;
-    list-style: none;
-}
+.nav-container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: 'Syncopate', sans-serif; font-weight: 700; font-size: 1.5rem; }
+.logo span { color: #555; }
 
-nav ul li { margin: 0 20px; }
-
+nav ul { display: flex; list-style: none; gap: 40px; }
 nav ul li a {
-    color: #fff;
-    text-decoration: none;
-    font-weight: bold;
-    text-transform: uppercase;
-    font-size: 14px;
+    text-decoration: none; color: var(--white); font-size: 0.7rem;
+    font-weight: 700; text-transform: uppercase; letter-spacing: 2px;
+    transition: 0.3s;
 }
+nav ul li a:hover { color: #888; }
 
-
-
-
+/* Hero Section */
 header {
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('arkaplan.jpg');
-    background-size: cover;
-    background-position: center;
-    padding: 100px 20px;
-    text-align: center;
-    min-height: 300px;
-    display: flex;
-    flex-direction: column; /* Yazıları alt alta dizer */
-    align-items: center;
-    justify-content: center;
-    color: white; /* İsim ve daktilo yazısı beyaz olur */
+    height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(to bottom, #000, #0a0a0a);
 }
 
-
-
-#typewriter {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: #ddd; /* Hafif gri, teknolojik bir hava katar */
-    min-height: 1.6em; /* Yazı yazılırken sayfanın zıplamasını engeller */
+.hero-content { text-align: center; }
+header h2 { font-weight: 300; letter-spacing: 10px; font-size: 0.9rem; margin-bottom: 10px; color: #666; }
+header h1 {
+    font-family: 'Syncopate', sans-serif; font-size: 4rem;
+    font-weight: 700; letter-spacing: -2px; line-height: 1;
 }
 
-
-/* Section Ayarları */
-section {
-    padding: 100px 20px;
+.typewriter {
+    margin-top: 20px; font-size: 1rem; color: #888; font-weight: 300; letter-spacing: 2px;
 }
 
-.section-container {
-    max-width: 1000px;
-    margin: 0 auto;
+/* Scroll Mouse */
+.scroll-indicator { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); text-align: center; }
+.scroll-indicator span { font-size: 0.6rem; letter-spacing: 3px; color: #444; }
+.mouse {
+    width: 20px; height: 35px; border: 2px solid #333; border-radius: 20px;
+    margin: 10px auto; position: relative;
+}
+.mouse::after {
+    content: ''; width: 4px; height: 4px; background: var(--white);
+    position: absolute; top: 8px; left: 50%; transform: translateX(-50%);
+    border-radius: 50%; animation: scroll 1.5s infinite;
 }
 
-h2 {
-    font-size: 2.5rem;
-    border-bottom: 3px solid #000;
-    display: inline-block;
-    margin-bottom: 30px;
-    text-transform: uppercase;
+@keyframes scroll { 0% { top: 8px; opacity: 1; } 100% { top: 20px; opacity: 0; } }
+
+/* Sections */
+.section-container { padding: 120px 10%; }
+.section-info { margin-bottom: 50px; }
+.step-num { font-size: 0.8rem; color: #444; font-weight: 700; display: block; }
+.title-main { font-family: 'Syncopate', sans-serif; font-size: 2.5rem; margin-top: 5px; }
+
+/* Kaizen Section */
+.full-width-dark { background: var(--white); color: var(--black); padding: 100px 0; text-align: center; }
+.phi-box h3 { font-family: 'Syncopate', sans-serif; font-size: 3rem; }
+.phi-box p { font-size: 1.2rem; max-width: 600px; margin: 20px auto; font-style: italic; }
+
+/* Timeline */
+.timeline { border-left: 1px solid #333; padding-left: 30px; }
+.timeline-item { margin-bottom: 50px; position: relative; }
+.timeline-item::before {
+    content: ''; position: absolute; left: -35px; top: 5px;
+    width: 9px; height: 9px; background: var(--white); border-radius: 50%;
 }
+.time-year { font-size: 0.8rem; font-weight: 800; color: #666; margin-bottom: 5px; }
+.time-content h3 { font-size: 1.5rem; margin-bottom: 10px; }
 
-/* Proje Kartları */
-.project-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+/* Modern Project Grid */
+.modern-project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; }
+.m-project-card { background: var(--gray); border: 1px solid #222; transition: 0.5s; }
+.m-project-card:hover { border-color: var(--white); transform: scale(1.02); }
+.m-card-img { height: 250px; background: #111; overflow: hidden; }
+.m-card-img img { width: 100%; height: 100%; object-fit: cover; opacity: 0.5; transition: 0.5s; }
+.m-project-card:hover img { opacity: 1; }
+.m-card-content { padding: 30px; }
+.m-card-content h4 { font-size: 1.2rem; margin-bottom: 10px; }
+.m-card-content a { color: var(--white); text-decoration: none; font-size: 0.7rem; font-weight: 900; letter-spacing: 1px; border-bottom: 2px solid var(--white); padding-bottom: 5px; }
+
+/* Skills Showcase */
+.skills-showcase { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 50px; }
+.skill-category h4 { border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px; font-size: 0.9rem; letter-spacing: 2px; }
+.skill-category ul { list-style: none; }
+.skill-category li { margin-bottom: 10px; color: #888; font-size: 0.9rem; }
+
+/* Contact */
+.contact-box { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; background: #050505; padding: 80px; border: 1px solid #111; }
+.minimal-form input, .minimal-form textarea {
+    width: 100%; background: transparent; border: none; border-bottom: 1px solid #333;
+    padding: 20px 0; color: white; margin-bottom: 20px; outline: none; transition: 0.3s;
 }
-
-.project-card {
-    background: #f9f9f9;
-    padding: 20px;
-    border: 1px solid #ddd;
-    transition: 0.3s;
+.minimal-form input:focus { border-color: white; }
+.minimal-form button {
+    background: white; color: black; border: none; padding: 15px 40px;
+    font-weight: 900; cursor: pointer; transition: 0.3s;
 }
+.minimal-form button:hover { background: #ccc; }
 
-.project-card:hover {
-    background: #000;
-    color: #fff;
-}
+footer { padding: 50px; text-align: center; font-size: 0.7rem; letter-spacing: 2px; color: #444; border-top: 1px solid #111; }
 
-.download-btn {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 8px 15px;
-    background: #333;
-    color: #fff;
-    text-decoration: none;
-    font-size: 13px;
-}
-
-/* Sosyal Medya */
-.social-links {
-    margin-top: 30px;
-}
-
-.social-links a {
-    font-size: 30px;
-    color: #000;
-    margin: 0 15px;
-    transition: 0.3s;
-}
-
-.social-links a:hover {
-    color: #666;
-}
-
-footer {
-    text-align: center;
-    padding: 40px;
-    background: #000;
-    color: #fff;
-}
-
-
-
-/* Yetenekler Bölümü Tasarımı */
-.skills-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr; /* Yan yana iki sütun */
-    gap: 15px;
-    margin-top: 20px;
-}
-
-.skill-item {
-    background: #f4f4f4;
-    padding: 15px;
-    border-left: 5px solid #000; /* Sol tarafa şık siyah bir çizgi */
-    font-weight: bold;
-    display: flex;
-    align-items: center;
-    gap: 10px; /* İkon ile yazı arasındaki boşluk */
-}
-
-.skill-item i {
-    font-size: 20px;
-    color: #333;
-}
-
-/* Mobilde tek sütun görünsün */
-@media (max-width: 600px) {
-    .skills-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-/* İletişim Formu Tasarımı */
-.contact-form {
-    background: #fdfdfd;
-    padding: 30px;
-    border: 1px solid #eee;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    margin-top: 20px;
-}
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 8px;
-    text-transform: uppercase;
-    font-size: 13px;
-}
-
-.form-group input, 
-.form-group textarea {
-    width: 100%;
-    padding: 12px;
-    border: 2px solid #ddd;
-    background: #fff;
-    font-family: inherit;
-    transition: 0.3s;
-}
-
-.form-group input:focus, 
-.form-group textarea:focus {
-    border-color: #000; /* Odaklanınca siyah olsun */
-    outline: none;
-}
-
-.submit-btn {
-    background: #000;
-    color: #fff;
-    padding: 12px 30px;
-    border: none;
-    cursor: pointer;
-    font-weight: bold;
-    text-transform: uppercase;
-    transition: 0.3s;
-    width: 100%;
-}
-
-.submit-btn:hover {
-    background: #333;
-    letter-spacing: 2px; /* Şık bir hover efekti */
-}
-
-/* Galeri Tasarımı */
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Fotoğrafları otomatik sığdırır */
-    gap: 15px;
-    margin-top: 20px;
-}
-
-.gallery-item {
-    position: relative;
-    height: 200px;
-    overflow: hidden;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s;
-}
-
-/* Üzerine gelince fotoğraf hafif büyüsün */
-.gallery-item:hover img {
-    transform: scale(1.1);
-}
-
-/* Fotoğrafın üzerindeki koyu katman ve yazı */
-.gallery-overlay {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background: rgba(0, 0, 0, 0.7); /* Siyah şeffaf arka plan */
-    color: #fff;
-    padding: 10px;
-    text-align: center;
-    font-size: 14px;
-    opacity: 0; /* Normalde görünmez */
-    transition: opacity 0.3s;
-}
-
-.gallery-item:hover .gallery-overlay {
-    opacity: 1; /* Üzerine gelince görünür */
+@media (max-width: 768px) {
+    header h1 { font-size: 2.5rem; }
+    .about-grid, .contact-box, .skills-showcase { grid-template-columns: 1fr; }
+    .nav-container ul { display: none; }
 }
